@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Royal - Clash Royale</title>
+    <!-- Tailwind CSS (para el diseño) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #0c143d;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .font-supercell {
+            font-family: "Arial Black", Arial, sans-serif;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.5);
+            -webkit-text-stroke: 0.5px rgba(0, 0, 0, 0.2);
+        }
+        /* --- Animaciones --- */
+        
+        .header-glow {
+            animation: subtleGlow 2.5s ease-in-out infinite alternate;
+        }
+        
+        @keyframes subtleGlow {
+            from {
+                text-shadow: 0 0 4px #facc15, 0px 2px 4px rgba(0, 0, 0, 0.5);
+            }
+            to {
+                text-shadow: 0 0 10px #fde047, 0 0 15px #facc15, 0px 2px 4px rgba(0, 0, 0, 0.5);
+            }
+        }
+        
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 0.7s ease-out forwards;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        main>section:nth-of-type(1) {
+            animation-delay: 0.2s;
+        }
+        
+        main>section:nth-of-type(2) {
+            animation-delay: 0.4s;
+        }
+        
+        main>section:nth-of-type(3) {
+            animation-delay: 0.6s;
+        }
+        /* Estilo para ocultar la barra de scroll del carrusel */
+        
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            /* IE y Edge */
+            scrollbar-width: none;
+            /* Firefox */
+        }
+        
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+            /* Chrome, Safari y Opera */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="min-h-screen bg-blue-900 bg-opacity-80 text-white p-4 sm:p-6 md:p-8">
+        <header class="text-center mb-8">
+            <div class="inline-flex items-center gap-4 mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="currentColor" class="text-yellow-400 transition-transform duration-300 hover:scale-125">
+                    <path d="M12 2L9.2 8.5H2l5.8 5.3-2.2 7.2L12 16.5l6.4 4.5-2.2-7.2L22 8.5h-7.2L12 2z" />
+                </svg>
+                <h1 class="text-5xl sm:text-6xl md:text-7xl font-bold text-yellow-400 tracking-wider font-supercell header-glow">
+                    Blog Royal
+                </h1>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24" fill="currentColor" class="text-yellow-400 transition-transform duration-300 hover:scale-125">
+                    <path d="M12 2L9.2 8.5H2l5.8 5.3-2.2 7.2L12 16.5l6.4 4.5-2.2-7.2L22 8.5h-7.2L12 2z" />
+                </svg>
+            </div>
+        </header>
+
+        <div class="max-w-7xl mx-auto">
+            <main class="w-full">
+                <!-- Sección Competitivo -->
+                <section class="bg-blue-900/70 border-2 border-yellow-500 rounded-lg p-6 mb-8 shadow-xl fade-in-section transition-all duration-300 ease-in-out hover:shadow-2xl hover:border-yellow-300 hover:scale-[1.01]">
+                    <h2 class="text-3xl md:text-4xl font-bold text-yellow-300 mb-6 font-supercell text-center">El Competitivo de Clash Royale</h2>
+                    <div class="mb-6 overflow-hidden rounded-lg border-2 border-yellow-400" style="aspect-ratio: 16/9;">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/WkgkgudEvlk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="prose prose-lg text-gray-200 max-w-none">
+                        <p>La Clash Royale League (CRL) ha evolucionado a lo largo de los años, convirtiéndose en un espectáculo global que reúne a los mejores jugadores del mundo. El formato actual, basado en torneos mensuales y un sistema de puntos, asegura
+                            que solo los más consistentes lleguen a las Finales Mundiales.</p>
+                        <p>Jugadores como Mohamed Light, Mugi y Morten han demostrado una habilidad y una capacidad de adaptación increíbles. Seguir la CRL no solo es emocionante, sino que también es una de las mejores maneras de aprender y mejorar tu propio
+                            juego.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Sección Comentarios -->
+                <section class="bg-blue-900/70 border-2 border-yellow-500 rounded-lg p-6 mb-8 shadow-xl fade-in-section transition-all duration-300 ease-in-out hover:shadow-2xl hover:border-yellow-300 hover:scale-[1.01]">
+                    <h2 class="text-3xl md:text-4xl font-bold text-yellow-300 mb-6 font-supercell text-center">Comentarios</h2>
+                    <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+                        <img src="https://theriagames.com/wp-content/uploads/2025/03/Evolved_P.E.K.K.A._card_render.webp" alt="PEKKA" class="hidden lg:block w-48 object-contain rounded-lg transition-transform duration-300 ease-in-out hover:scale-105" />
+                        <div class="w-full max-w-2xl text-center">
+                            <div class="bg-blue-900/50 border-2 border-yellow-500 rounded-lg p-6 mb-8 shadow-lg">
+                                <h3 class="text-2xl font-supercell text-yellow-300 mb-4">Sección de Comentarios</h3>
+                                <p class="text-gray-300">Los comentarios están temporalmente desactivados.</p>
+                            </div>
+                        </div>
+                        <img src="https://preview.redd.it/what-are-your-opinions-about-mini-p-e-k-k-a-v0-twdq9lh27m6c1.png?width=1080&crop=smart&auto=webp&s=c65ce5a63e05610fe3683c23420067ab3de58669" alt="Mini PEKKA" class="hidden lg:block w-48 object-contain rounded-lg transition-transform duration-300 ease-in-out hover:scale-105"
+                        />
+                    </div>
+                </section>
+
+                <!-- Sección Metas (CARRUSEL) -->
+                <section class="bg-blue-900/70 border-2 border-yellow-500 rounded-lg p-6 mb-8 shadow-xl fade-in-section transition-all duration-300 ease-in-out hover:shadow-2xl hover:border-yellow-300 hover:scale-[1.01]">
+                    <h2 class="text-3xl md:text-4xl font-bold text-yellow-300 mb-8 font-supercell text-center">El Meta Actual: Mazos Dominantes</h2>
+
+                    <div class="relative max-w-3xl mx-auto">
+                        <!-- Carrusel Container -->
+                        <div id="project-carousel" class="flex overflow-x-scroll snap-x snap-mandatory space-x-6 p-1 hide-scrollbar">
+
+                            <!-- Tarjeta de Mazo 1 (Imagen Local) -->
+                            <div class="flex-shrink-0 w-full snap-center">
+                                <div class="bg-blue-800/80 border border-yellow-500 rounded-xl overflow-hidden shadow-lg transition duration-300">
+                                    <img class="w-full h-64 " src="meta1.png" alt="Mazo X-Bow">
+                                    <div class="p-5">
+                                        <h3 class="text-2xl font-bold text-yellow-300 mb-2 font-supercell">X-Bow eSpirit cycle:</h3>
+                                        <p class="text-gray-200 mb-3 text-base">A pesar de tener un ataque no tan poderoso la defensa de este mazo es muy buena, la sinergia que hacen las cartas y lo bien balanceado que puedes hacer el ciclado de cartas hace que destaque mucho entre todos los
+                                            mazos.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tarjeta de Mazo 2 (Imagen Local) -->
+                            <div class="flex-shrink-0 w-full snap-center">
+                                <div class="bg-blue-800/80 border border-yellow-500 rounded-xl overflow-hidden shadow-lg transition duration-300">
+                                    <img class="w-full h-64 " src="meta2.png" alt="Mazo Mortero">
+                                    <div class="p-5">
+                                        <h3 class="text-2xl font-bold text-yellow-300 mb-2 font-supercell">Evo Mortar Skeleton Barrel:</h3>
+                                        <p class="text-gray-200 mb-3 text-base">Este mazo se especializa en la defensa, aunque su ataque no se queda atras, tambien tiene un ataque muy fuerte, es bastante versatil aunque tienes que saber cuando usar tus cartas debidoa que no tienen una grande
+                                            sinergia entre ellas.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tarjeta de Mazo 3 (Imagen Local) -->
+                            <div class="flex-shrink-0 w-full snap-center">
+                                <div class="bg-blue-800/80 border border-yellow-500 rounded-xl overflow-hidden shadow-lg transition duration-300">
+                                    <img class="w-full h-64 " src="meta3.png" alt="Mazo Dart Goblin">
+                                    <div class="p-5">
+                                        <h3 class="text-2xl font-bold text-yellow-300 mb-2 font-supercell">Evo Dart Goblin 2.6 Bait:</h3>
+                                        <p class="text-gray-200 mb-3 text-base">Su defensa del mazo es lo mas fuerte del mismo, su ataque deja mucho que desear debido a que es muy dependiente de como el rival use su carta de tronco, aunque la sinergia y la versatilidad que tiene el maso es
+                                            bastante buena y podras dominarlo de forma facil.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tarjeta de Mazo 4 (Imagen Local) -->
+                            <div class="flex-shrink-0 w-full snap-center">
+                                <div class="bg-blue-800/80 border border-yellow-500 rounded-xl overflow-hidden shadow-lg transition duration-300">
+                                    <img class="w-full h-64 " src="meta4.png" alt="Mazo Goblin Giant">
+                                    <div class="p-5">
+                                        <h3 class="text-2xl font-bold text-yellow-300 mb-2 font-supercell">Evo Goblin Giant Witch:</h3>
+                                        <p class="text-gray-200 mb-3 text-base">La versatilidad del mazo es la mejor del juego, el como se adapta a ir contra diferentes mazos es una de las mejores en el juego, su defensa tambien es la mejor del juego, aunque su sinergia no es tan buena ni su
+                                            ataque, el hecho de tener una defensa tan buena y versatilidad hace que sea de los mejores mazos.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Botones de Navegación (Estilo corregido) -->
+                        <button id="prev-button" class="absolute -left-4 sm:-left-6 top-1/2 transform -translate-y-1/2 bg-yellow-500 text-blue-900 p-3 rounded-full shadow-lg hover:bg-yellow-400 transition duration-150 z-20">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M15 19l-7-7 7-7"></path></svg>
+                        </button>
+                        <button id="next-button" class="absolute -right-4 sm:-right-6 top-1/2 transform -translate-y-1/2 bg-yellow-500 text-blue-900 p-3 rounded-full shadow-lg hover:bg-yellow-400 transition duration-150 z-20">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"></path></svg>
+                        </button>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+        <footer class="text-center mt-12 pt-8 border-t-2 border-yellow-700/50">
+            <p class="text-gray-400">Blog de fans para fans. Clash Royale y todos sus elementos son propiedad de Supercell.</p>
+        </footer>
+    </div>
+
+    <!-- Bootstrap JS (para funcionalidad, no para diseño) -->
+    <!-- Corregido el error tipográfico 'xintegrity' -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <!-- SCRIPT DEL CARRUSEL (MOVIDO AQUÍ) -->
+    <script>
+        const carousel = document.getElementById('project-carousel');
+        const prevButton = document.getElementById('prev-button');
+        const nextButton = document.getElementById('next-button');
+
+        if (carousel && prevButton && nextButton) {
+            // Función para scrollear el carrusel una tarjeta a la vez
+            function scrollCarousel(direction) {
+                const firstCard = carousel.querySelector('.flex-shrink-0');
+                if (!firstCard) return;
+
+                // El tamaño del scroll es el ancho de la tarjeta + el espacio (space-x-6 = 1.5rem = 24px)
+                const scrollSize = firstCard.offsetWidth + 24;
+                let targetScroll = carousel.scrollLeft;
+
+                if (direction === 'next') {
+                    targetScroll += scrollSize;
+                } else if (direction === 'prev') {
+                    targetScroll -= scrollSize;
+                }
+
+                carousel.scrollTo({
+                    left: targetScroll,
+                    behavior: 'smooth'
+                });
+            }
+
+            nextButton.addEventListener('click', () => scrollCarousel('next'));
+            prevButton.addEventListener('click', () => scrollCarousel('prev'));
+        }
+    </script>
+</body>
+
+</html>
